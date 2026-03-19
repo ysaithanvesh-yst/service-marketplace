@@ -48,4 +48,4 @@ The platform features a modern, "Glassmorphic" design with:
 - **Responsiveness**: Fully optimized for mobile and desktop.
 
 ---
-Built with ❤️ by your Senior Full Stack Engineering Partner.
+
